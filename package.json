@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-mastery",
+  "version": "1.0.0",
+  "description": "",
+  "main": "01-day.js",
+  "scripts": {
+    "start": "app.js",
+    "dev": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vibhash0001/nodejs-mastery.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vibhash0001/nodejs-mastery/issues"
+  },
+  "homepage": "https://github.com/Vibhash0001/nodejs-mastery#readme"
+}
