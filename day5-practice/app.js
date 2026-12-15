@@ -8,27 +8,28 @@ fs.writeFile("student.txt", "Name: Vibhash\nBranch: CSE\n", (err) => {
 
     console.log("Student information saved");
 
-});
+    fs.readFile("student.txt", "utf-8", (err, data) => {
+        if(err){
+            console.log(err);
+            return;
+        }
 
-fs.readFile("student.txt", "utf-8", (err, data) => {
-    if(err){
-        console.log(err);
-        return;
-    }
+        console.log(data);
 
-    console.log(data);
+        fs.appendFile("student.txt", "Semester: 3\n", (err) => {
+            if(err){
+                console.log(err);
+                return;
+            }
+            console.log("Student information updated!");
 
-});
+        });
 
-
-fs.appendFile("student.txt", "Semester: 3\n", (err) => {
-    if(err){
-        console.log(err);
-        return;
-    }
-
-    console.log("Student information updated!");
+    });
 
 });
 
-// Orders of execution can be unintensional cz all the three functions start working independently
+// Orders of execution will be acc to us as every fn wait to complete the prev one
+// This is called callback hell
+
+
