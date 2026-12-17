@@ -23,11 +23,22 @@ fs.writeFile("student.txt", "Name: Vibhash\nBranch: CSE\n", (err) => {
             }
             console.log("Student information updated!");
 
+            fs.rm('student.txt', (err) => {
+                if(err){
+                    console.log(err.message);
+                    return;
+                }
+
+                console.log("File deleted")
+            });
+
         });
 
     });
 
 });
+
+
 
 // Orders of execution will be acc to us as every fn wait to complete the prev one
 // This is called callback hell
